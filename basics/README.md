@@ -12,3 +12,4 @@
 - 9-firstdirdeletion: deletes the directory my_first_directory in /tmp.
 - 10-back: changes the working directory to the previous one.
 - 11-lists: lists all files (including hidden) in the current directory, its parent, and /boot, in long format.
+- 12-file_type: prints the type of the file iamafile in /tmp.
